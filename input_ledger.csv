@@ -1,0 +1,13 @@
+date,account,type,debit,credit
+1/1/2026,Accounts Receivable,Asset,5000,
+1/1/2026,Service Revenue,Revenue,,5000
+1/4/2026,Rent Expense,Expense,560,
+1/4/2026,Cash,Asset,,560
+1/5/2026,Cash,Asset,5000,
+1/5/2026,Accounts Receivable,Asset,,5000
+1/7/2026,Office Equipment,Asset,600,
+1/7/2026,Accounts Payable,Liability,,600
+,,,,
+,,,,
+,,,,
+,,,,
